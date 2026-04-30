@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>01_JSP</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form action="radio_botones.jsp" method="POST" name="botones">
+            numero 1: <input type="text" name="dato_uno">
+            <br><br>
+            numero 2: <input type="text" name="dato_dos">
+            <br><br><br><!-- saltos -->
+            tipo:<br><br>
+            <input type="radio" name="operacion" value="suma">Sumar<br>
+            <input type="radio" name="operacion" value="resta">Restar<br>
+            <input type="radio" name="operacion" value="multiplicacion">Multiplicar<br>
+            <input type="radio" name="operacion" value="division">Dividir<br>
+            <br><br><br>
+            <input type="submit" name="envio" value="enviar">
+        </form>
+    </body>
+</html>
